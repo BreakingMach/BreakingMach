@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/mach-banner.svg" alt="Pastel banner with a soft linen texture, bows, hearts, and sparkles" width="900"></p>
+<p align="center"><img src="assets/mach-banner.webp" alt="Green night-vision-style illustration" width="900"></p>
 
 <h1 align="center"><img src="assets/mach-greeting.gif" alt="Hey, I’m MACH" width="440"></h1>
 <p align="center"><b>CSE (AI &amp; ML) student · Computer Vision · Applied ML</b></p>
@@ -30,4 +30,4 @@ A browser-based waste sorting assistant. It detects six waste categories, tracks
 ---
 
 <p align="center"><b>Thanks for stopping by!</b></p>
-<p align="center"><img src="assets/mach-footer.svg" alt="Matching pastel bows, hearts, and sparkles" width="420"></p>
+<p align="center"><img src="assets/mach-footer.webp" alt="Jet over the ocean with the caption HOLY SHIT, This is awesome." width="420"></p>
