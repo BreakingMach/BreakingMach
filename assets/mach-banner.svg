@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img"><title>MACH flight-inspired profile banner</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0B1424"/><stop offset="1" stop-color="#193B54"/></linearGradient>
+ <linearGradient id="trail"><stop stop-color="#A5E6F7" stop-opacity="0"/><stop offset="1" stop-color="#A5E6F7" stop-opacity=".85"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#80BCD1" stroke-opacity=".14"/></pattern>
+ <clipPath id="frame"><rect width="1200" height="320" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <path fill="url(#sky)" d="M0 0h1200v320H0z"/><path fill="url(#grid)" d="M0 0h1200v320H0z"/>
+ <g fill="none" stroke="#75BCD3" stroke-opacity=".45">
+  <circle cx="937" cy="157" r="82"/><circle cx="937" cy="157" r="123" stroke-dasharray="2 7"/><circle cx="937" cy="157" r="154"/>
+  <path d="M937 7v26m0 249v28M781 157h27m258 0h27m-55-103 16-16M824 270l16-16"/>
+ </g>
+ <g fill="none" stroke="url(#trail)" stroke-width="2"><path d="M514 289 908 172M526 259 901 150M590 296 914 192"/></g>
+ <g transform="translate(935 148) rotate(73)">
+  <path d="M0 -101c9 13 12 39 12 68v12L97 26v14L12 22v36l26 17v9L0 77l-38 7v-9L-12 58V22l-85 18V26l85-47v-12c0-29 3-55 12-68Z" fill="#BFE9F4" stroke="#EFFBFF" stroke-width="2"/>
+  <path d="M0 -65c4 7 5 15 5 25H-5c0-10 1-18 5-25Z" fill="#182E44"/><path d="M0 -24v91" stroke="#568FA7" stroke-width="1.5"/>
+ </g>
+ <path d="M64 58h45m-45 0v30M1135 262h-45m45 0v-30" stroke="#FFC978" stroke-width="2" fill="none"/>
+ <text x="80" y="111" fill="#FFC978" font-size="16" letter-spacing="5" font-family="monospace">BREAKINGMACH</text>
+ <text x="73" y="212" fill="#F3FAFF" font-size="112" font-weight="800" letter-spacing="10" font-family="system-ui,sans-serif">MACH</text>
+ <text x="81" y="257" fill="#AED8E8" font-size="17" letter-spacing="2.5" font-family="monospace">COMPUTER VISION / APPLIED ML</text>
+</g></svg>
