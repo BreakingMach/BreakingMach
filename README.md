@@ -28,10 +28,11 @@ An experimental equity research terminal using XGBoost, interactive price charts
 ### 🥗 NutriScanX
 A photo-based meal and nutrition-label scanner using Gemini vision, USDA FoodData Central and adjustable portion estimates. [Try the live demo](https://nutriscanx.onrender.com/) · [Repository (private)](https://github.com/BreakingMach/NutriScanX).
 
-| Project | What it does |
-| --- | --- |
-| [Ayurvedic Record Clustering](https://github.com/BreakingMach/Ayurvedic-Record-Clustering) | Compares distance measures for grouping mixed-type records and retrieving similar cases. |
-| [Campus Parking Assistant](https://github.com/BreakingMach/Campus-Parking-Occupancy-Prediction-Intelligent-Parking-Assistant) | Uses YOLO to count vehicles and predicts campus parking availability at arrival time. |
+### 🌿 [Ayurvedic Record Clustering](https://github.com/BreakingMach/Ayurvedic-Record-Clustering)
+Compares distance measures for grouping mixed-type records and retrieving similar cases.
+
+### 🅿️ [Campus Parking Assistant](https://github.com/BreakingMach/Campus-Parking-Occupancy-Prediction-Intelligent-Parking-Assistant)
+Uses YOLO to count vehicles and predicts campus parking availability at arrival time.
 
 ---
 
