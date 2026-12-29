@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/mach-banner.webp" alt="Green night-vision-style illustration" width="900"></p>
 
-<h1 align="center"><img src="assets/mach-greeting.gif" alt="Hey, I’m MACH" width="440"></h1>
+<h1 align="center"><img src="assets/mach-greeting-nvg.gif" alt="HI, I AM MACH — animated night-vision greeting" width="680"></h1>
 <p align="center"><b>CSE (AI &amp; ML) student · Computer Vision · Applied ML</b></p>
 
 ---
@@ -21,6 +21,12 @@
 
 ### ♻️ [GreenSort](https://github.com/BreakingMach/GreenSort)
 A browser-based waste sorting assistant. It detects six waste categories, tracks items from a webcam or video, and exports sorting events to CSV.
+
+### 📈 [StockLab](https://github.com/BreakingMach/StockLab)
+An experimental equity research terminal using XGBoost, interactive price charts, headline sentiment and a transparent model audit. [Launch the live app](https://breakingmach.github.io/StockLab/launch.html).
+
+### 🥗 NutriScanX
+A photo-based meal and nutrition-label scanner using Gemini vision, USDA FoodData Central and adjustable portion estimates. [Try the live demo](https://nutriscanx.onrender.com/) · [Repository (private)](https://github.com/BreakingMach/NutriScanX).
 
 | Project | What it does |
 | --- | --- |
