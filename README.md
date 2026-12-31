@@ -20,13 +20,13 @@
 ## ⚡ Featured projects
 
 ### ♻️ [GreenSort](https://github.com/BreakingMach/GreenSort)
-A browser-based waste sorting assistant. It detects six waste categories, tracks items from a webcam or video, and exports sorting events to CSV.
+A browser-based waste sorting assistant. It detects six waste categories, tracks items from a webcam or video, and exports sorting events to CSV. [Try the live app](https://greensort-svlh.onrender.com/).
 
 ### 📈 [StockLab](https://github.com/BreakingMach/StockLab)
 An experimental equity research terminal using XGBoost, interactive price charts, headline sentiment and a transparent model audit. [Launch the live app](https://breakingmach.github.io/StockLab/launch.html).
 
 ### 🥗 [NutriScanX](https://github.com/BreakingMach/NutriScanX)
-A photo-based meal and nutrition-label scanner using Gemini vision, USDA FoodData Central and adjustable portion estimates. [Try the live demo](https://nutriscanx.onrender.com/).
+A photo-based meal and nutrition-label scanner using Gemini vision, USDA FoodData Central and adjustable portion estimates. Public sample demo; real scans are access-protected. [Try the live demo](https://nutriscanx.onrender.com/).
 
 ### 🌿 [Ayurvedic Record Clustering](https://github.com/BreakingMach/Ayurvedic-Record-Clustering)
 Compares distance measures for grouping mixed-type records and retrieving similar cases.
