@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/mach-banner.webp" alt="Green military-themed night-vision illustration" width="900"></p>
+<p align="center"><img src="assets/mach-banner-nightops.webp" alt="Green military-themed night-vision illustration" width="900"></p>
 
-<h1 align="center"><img src="assets/mach-greeting-nvg.gif" alt="HI, I AM MACH — animated Orbitron night-vision greeting" width="680"></h1>
+<h1 align="center"><img src="assets/mach-greeting-orbitron.gif" alt="HI, I AM MACH — animated Orbitron night-vision greeting" width="680"></h1>
 <p align="center"><b>CSE (AI &amp; ML) student · Computer Vision · Applied ML</b></p>
 
 ---
